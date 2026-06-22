@@ -1,0 +1,52 @@
+Subject: Figure 4 - Fungal NSE5-NSE6 AF3 Results Ready for Review
+
+Hi Calum,
+
+Please find attached the materials for Figure 4 (Fungal NSE5-NSE6 Structural Comparison). Summary:
+
+DELIVERABLES
+------------
+
+1. SEQUENCES (source of truth: SOP FASTA files)
+   All 12 sequences (6 species x 2 subunits) validated:
+   - Saccharomyces_cerevisiae       NSE5= 556aa  NSE6=  464aa
+   - Candida_albicans               NSE5= 686aa  NSE6=  527aa
+   - Candida_glabrata               NSE5= 554aa  NSE6=  361aa
+   - Candidozyma_auris              NSE5= 647aa  NSE6=  530aa
+   - Aspergillus_fumigatus          NSE5= 556aa  NSE6=  689aa
+   - Cryptococcus_neoformans        NSE5= 719aa  NSE6= 1421aa
+
+   Key validations:
+   [OK] C. neoformans NSE6: 1421 aa (verified vs SOP FASTA 06)
+   [OK] C. glabrata NSE6: 361 aa (~100 aa shorter than Sc)
+   [OK] A. fumigatus NSE6: UniParc ID (UPI003CD0FAFC)
+
+2. ALPHA FOLD3 SUBMISSION
+   - Guide: output_fig4/af3_guide/submission_guide.md
+   - 6 jobs total; FASTA ready: output_fig4/fasta/
+   - Naming: Fig4_{SpeciesCode}_NSE56_AF3
+
+3. VALIDATION SCRIPTS
+   - PyMOL: output_fig4/validation_scripts/step3_validate_pymol.pml
+   - ChimeraX: output_fig4/validation_scripts/step3_validate_chimerax.cxc
+   - RMSD/TM-score: output_fig4/validation_scripts/step3_calculate_metrics.py
+   - pLDDT distribution: output_fig4/validation_scripts/step3_plddt_distribution.py
+
+4. ANALYSIS SCRIPTS
+   - PAE heatmaps: output_fig4/pae_analysis/step3b_pae_analysis.py
+   - Interface conservation: output_fig4/conservation_analysis/step3c_interface_conservation.pml
+   - Functional annotation: output_fig4/functional_annotation/step3d_functional_annotation.pml
+
+5. VISUALIZATION
+   - PyMOL main: output_fig4/figures/step4_figure4_render.pml
+   - Matplotlib stats: output_fig4/figures/step4_statistical_plots.py
+   - Multi-species overlay: output_fig4/figures/step4_multispecies_overlay.pml
+
+6. DELIVERABLES
+   - Legend: output_fig4/deliverables/fig4_legend.txt
+   - This email: output_fig4/deliverables/email_template_to_calum.txt
+   - Supplement checklist: output_fig4/deliverables/supplement_checklist.md
+
+NEXT STEPS: Submit to AF3 Server -> Download results -> Run validation -> Render figures
+
+Best regards

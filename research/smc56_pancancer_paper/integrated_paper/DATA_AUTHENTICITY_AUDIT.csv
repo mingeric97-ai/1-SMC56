@@ -1,0 +1,6 @@
+Data layer,Files/source,Evidence found,Used in,Conclusion
+UCSC Xena Toil expression,tcga_RSEM_gene_tpm.gz,Public URL documented in DATA_SOURCES.md; processed cache present,"Used for Fig 1-5, Supp A-E",Verified locally by cache tables and scripts; direct URL should be re-downloaded before submission
+TCGA PanCan Atlas phenotype,TCGA_phenotype_denseDataOnlyDownload.tsv.gz,Public Xena PanCan Atlas; URL documented,Cancer type/sample annotation,Verified by local cache sample/cancer fields
+GDC PanCan-DDR-2018,"DDRscores.tsv, Samples.tsv, Scores.tsv",Local raw TSV files present in data/PanCan-DDR-2018; official GDC page verified,Fig 5-6 HRD/aneuploidy/WGD validation,"Strong evidence, suitable for manuscript"
+SHAP/SI drivers,shap_values.csv,Derived cache table only; generation script exists,Supplementary feature explanation,"Exploratory; report as model interpretation, not independent biological validation"
+scRNA/ATAC/ChIP-seq,Not present in this folder,No raw matrices/accessions found in figures folder,Not used for completed claims,Must not claim as completed in this paper unless added and rerun

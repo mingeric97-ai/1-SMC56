@@ -1,0 +1,44 @@
+# ChimeraX Validation Script for Figure 4 — Cross-validation
+# Usage: chimerax --script step3_validate_chimerax.cxc
+
+open 7SDE
+cartoon #1
+color #1 gray
+ribbonscale 1.5 #1
+
+# Open AF3 predictions (update paths after download)
+# open ../af3_results/Sc/Fig4_Sc_NSE56_AF3/predicted_structure.pdb
+# open ../af3_results/Ca/Fig4_Ca_NSE56_AF3/predicted_structure.pdb
+# open ../af3_results/Cg/Fig4_Cg_NSE56_AF3/predicted_structure.pdb
+# open ../af3_results/Cau/Fig4_Cau_NSE56_AF3/predicted_structure.pdb
+# open ../af3_results/Af/Fig4_Af_NSE56_AF3/predicted_structure.pdb
+# open ../af3_results/Cn/Fig4_Cn_NSE56_AF3/predicted_structure.pdb
+
+# Style predictions with Vasso Fig 1 colors
+# cartoon #2; color #2/red,red       # Sc NSE5 warm
+# cartoon #3; color #3/orange,orange   # Ca
+# cartoon #4; color #4/yellow,yellow   # Cg
+# cartoon #5; color #5/green,green     # Cau
+# cartoon #6; color #6/cyan,cyan       # Af
+# cartoon #7; color #7/blue,blue       # Cn
+
+# Align using NSE6 (chain B) as anchor
+# matchmaker #2/B with #1/B
+# matchmaker #3/B with #1/B
+# matchmaker #4/B with #1/B
+# matchmaker #5/B with #1/B
+# matchmaker #6/B with #1/B
+# matchmaker #7/B with #1/B pair ss false  # Cn: pair ss false (IDR disrupts SS matching)
+
+# RMSD calculation per species vs reference
+# rmsd #2/B with #1/B
+# rmsd #3/B with #1/B
+# rmsd #4/B with #1/B
+# rmsd #5/B with #1/B
+# rmsd #6/B with #1/B
+# rmsd #7/B with #1/B
+
+light soft
+view orient
+save output_fig4/figures/chimerax_validation.cxs
+# image save output_fig4/figures/chimerax_validation.png supersample 3 width 2400 height 1800

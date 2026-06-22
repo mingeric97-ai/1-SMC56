@@ -1,0 +1,57 @@
+================================================================================
+FIGURE 4 LEGEND (Draft)
+================================================================================
+
+Title: Structural comparison of fungal NSE5-NSE6 heterodimers reveals
+       species-specific adaptations while preserving the conserved core fold
+
+--------------------------------------------------------------------------------
+
+Panel A: Reference structure of the S. cerevisiae NSE5-NSE6 heterodimer
+         (PDB 7SDE, 3.2 A cryo-EM). NSE5 shown in warm red tones;
+         NSE6 shown in cool blue tones. Domain organization annotated.
+
+Panel B: Structural overlay of NSE5-NSE6 heterodimers from six fungal
+         species, aligned on the NSE6 core domain. Color key below.
+
+         Color key (NSE5 / NSE6):
+           Saccharomyces_cerevisiae    #E74C3C /    #3498DB (reference)
+           Candida_albicans        #F39C12 /    #2980B9
+           Candida_glabrata        #E67E22 /    #1ABC9C (truncated NSE6)
+           Candidozyma_auris       #D35400 /    #16A085
+           Aspergillus_fumigatus    #C0392B /    #27AE60
+           Cryptococcus_neoformans    #922B21 /    #1F618D (large IDR in NSE6)
+
+Panel C: Per-residue confidence (pLDDT) mapped onto S. cerevisiae AF3
+         prediction. Blue = high (>90); White = moderate (70-90); Red = low (<70).
+
+Panel D: Close-up of NSE5-NSE6 dimer interface. Conserved interface residues
+         shown as sticks, colored by conservation level (red=high, orange=moderate, yellow=variable).
+
+--------------------------------------------------------------------------------
+
+METHODS
+--------------------------------------------------------------------------------
+
+Sequences from SOP FASTA files (source of truth):
+  - Saccharomyces_cerevisiae: NSE5=Q03718 (556aa), NSE6=P40026 (464aa)
+  - Candida_albicans: NSE5=A0A1D8PKK5 (686aa), NSE6=A0A1D8PNX6 (527aa)
+  - Candida_glabrata: NSE5=Q6FSX3 (554aa), NSE6=Q6FWW8 (361aa)
+  - Candidozyma_auris: NSE5=A0A2H1A6T8 (647aa), NSE6=A0AAW0V9V3 (530aa)
+  - Aspergillus_fumigatus: NSE5=Q4WQL7 (556aa), NSE6=UPI003CD0FAFC (689aa)
+  - Cryptococcus_neoformans: NSE5=Q5KC21 (719aa), NSE6=Q5KNF5 (1421aa)
+
+Structure prediction: AlphaFold3 Server (https://alphafoldserver.com), complex mode.
+Quality thresholds: ipTM>0.75 (good), pTM>0.7 (good), mean pLDDT>80 (good).
+Alignment: NSE6 core domain anchor. For Cn NSE6 (1421 aa), only residues 700+ used.
+Visualization: PyMOL 2.x + ChimeraX 1.x + Matplotlib 3.x. Color scheme: Paterson et al. Fig 1.
+
+--------------------------------------------------------------------------------
+
+NOTES
+--------------------------------------------------------------------------------
+
+1. C. neoformans NSE6 contains a large IDR (~aa 1-700 of 1421 total), not resolved in AF3.
+2. C. glabrata NSE6 is significantly shorter (361 aa vs Sc 464 aa), ~100 aa truncation.
+3. A. fumigatus NSE6 uses UniParc accession (UPI003CD0FAFC), not standard UniProt ID.
+4. All sequence data sourced from SOP FASTA files (source of truth).

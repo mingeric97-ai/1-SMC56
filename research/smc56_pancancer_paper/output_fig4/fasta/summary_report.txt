@@ -1,0 +1,31 @@
+================================================================================
+Figure 4 — Sequence Validation Report
+Generated: 2026-06-06 19:16
+================================================================================
+
+Species                   Subunit  UniProt            Length Status
+--------------------------------------------------------------------------------
+Saccharomyces_cerevisiae  NSE5     Q03718                556 OK
+                          NSE6     P40026                464 OK
+Candida_albicans          NSE5     A0A1D8PKK5            686 OK
+                          NSE6     A0A1D8PNX6            527 OK
+Candida_glabrata          NSE5     Q6FSX3                554 OK
+                          NSE6     Q6FWW8                361 OK
+Candidozyma_auris         NSE5     A0A2H1A6T8            647 OK
+                          NSE6     A0AAW0V9V3            530 OK
+Aspergillus_fumigatus     NSE5     Q4WQL7                556 OK
+                          NSE6     UPI003CD0FAFC         689 OK
+Cryptococcus_neoformans   NSE5     Q5KC21                719 OK
+                          NSE6     Q5KNF5               1421 OK
+
+--------------------------------------------------------------------------------
+Summary:
+  Total species processed: 6
+  Total heterodimer FASTAs generated: 6
+  Total monomer FASTAs generated: 12
+
+Key notes:
+  - C. neoformans NSE6: 1421 aa (contains large IDR ~aa 1-700)
+  - C. glabrata NSE6: 361 aa (~100 aa shorter than Sc NSE6 464aa)
+  - A. fumigatus NSE6: UniParc accession (UPI003CD0FAFC)
+  - All sequences sourced from SOP FASTA files (source of truth)

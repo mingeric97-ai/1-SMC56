@@ -1,0 +1,301 @@
+IQ-TREE multicore version 2.3.6 for MacOS ARM 64-bit built Aug  4 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    MingdeMacBook-Pro.local (SSE4.2, 16 GB RAM)
+Command: iqtree2 -s euk5_orths2.SMC1.linsi.gt001.cut.fa -m LG+I+G4 -bb 1000 -nt AUTO -pre SMC1_quick
+Seed:    134023 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Aug  6 14:05:11 2025
+Kernel:  SSE2 - auto-detect threads (8 CPU cores detected)
+
+Reading alignment file euk5_orths2.SMC1.linsi.gt001.cut.fa ... Fasta format detected
+Reading fasta file: done in 0.00444603 secs using 82.19% CPU
+Alignment most likely contains protein sequences
+Alignment has 226 sequences with 1208 columns, 1207 distinct patterns
+910 parsimony-informative, 287 singleton sites, 11 constant sites
+                       Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.000221014 secs using 328.9% CPU
+   1  VAVCUL000360/3-601      50.41%    failed      0.00%
+   2  CARMEM000730/3-682      43.71%    passed     14.92%
+   3  PARTET012383/41-707     44.78%    failed      0.00%
+   4  TETTHE001293/3-732      39.57%    failed      0.00%
+   5  PSEPER000569/45-717     44.29%    failed      0.00%
+   6  OXYTRI001584/40-693     45.86%    failed      0.00%
+   7  STEHIS000387/40-693     45.86%    failed      0.00%
+   8  STRRAT004761/3-656      45.86%    failed      0.00%
+   9  GIAINT001053/5-745      38.66%    passed      5.80%
+  10  DYSBRE008663/2-420      65.31%    failed      0.00%
+  11  TRIVAG031999/3-626      48.34%    failed      0.00%
+  12  TRESPE002893/1-608      49.67%    failed      0.00%
+  13  TRIVAG011465/1-468      61.26%    passed     98.91%
+  14  ANAIGN002722/1-241      80.05%    failed      0.00%
+  15  ANDGOD002186/22-792     36.18%    failed      0.21%
+  16  LENLIM001500/1-273      77.40%    passed     37.04%
+  17  CRYCOH039325/127-814    43.05%    passed     11.53%
+  18  SYMSPE032472/1-594      50.83%    failed      2.83%
+  19  CRYCOH039620/1-568      53.23%    failed      0.01%
+  20  CRYCOH012654/217-697    60.18%    failed      0.03%
+  21  PERMAR007032/42-801     37.09%    failed      2.71%
+  22  HEMSPE002742/12-709     42.22%    passed     55.18%
+  23  HEMSPE003538/12-710     42.14%    passed     74.21%
+  24  SYMSPE015912/12-583     52.65%    failed      0.14%
+  25  CRYCOH010185/1-185      84.77%    passed      7.16%
+  26  HEMSPE001026/165-840    44.04%    passed     20.02%
+  27  HEMSPE004813/12-685     44.21%    failed      0.01%
+  28  VITBRA003157/13-721     41.31%    passed     28.81%
+  29  TOXGON004782/180-996    32.37%    failed      0.00%
+  30  THEPAR003132/73-743     44.45%    failed      0.00%
+  31  PLAFAL002941/221-1018   33.94%    failed      0.00%
+  32  SPISPE009864/1-69       94.29%    passed     27.42%
+  33  SYMSPE052417/27-649     48.43%    failed      0.01%
+  34  CHRVEL026515/17-767     37.83%    passed     25.27%
+  35  CRYMUR002898/28-735     41.39%    failed      0.00%
+  36  ELPMAR016941/42-837     34.11%    failed      0.00%
+  37  BARSPE004269/4-705      41.89%    failed      0.00%
+  38  BODSAL010293/6-706      41.97%    passed      8.75%
+  39  LAPGUS023365/3-172      85.93%    passed     11.71%
+  40  TRYBRU003939/5-715      41.14%    failed      1.72%
+  41  LEIMAJ007480/5-743      38.82%    failed      0.00%
+  42  COLSPE013552/236-734    58.69%    passed     15.39%
+  43  COLVIE009524/1-395      67.30%    failed      3.03%
+  44  COLVIE000924/3-175      85.68%    passed     79.03%
+  45  TELSUB046350/12-328     73.76%    passed      7.94%
+  46  ANCTWI029425/1-235      80.55%    passed     20.54%
+  47  APISPI005943/19-723     41.64%    failed      3.06%
+  48  PAPANK006999/6-709      41.72%    failed      0.52%
+  49  PERSPE005094/6-708      41.80%    passed     30.04%
+  50  ENTSUL032979/1-298      75.33%    passed     31.11%
+  51  RHYHUM037927/17-733     40.65%    failed      0.04%
+  52  HEMPHA020163/32-723     42.72%    passed     12.92%
+  53  EUGLON038967/1-280      76.82%    passed     86.38%
+  54  EUGLON014080/21-425     66.47%    failed      2.30%
+  55  ENTSUL003545/20-434     65.65%    passed     13.61%
+  56  PYGBIF002257/6-695      42.88%    passed     90.31%
+  57  PHYPOL000832/5-735      39.49%    passed     29.02%
+  58  LENLIM017679/149-310    86.59%    passed     50.66%
+  59  DICDIS004295/3-774      36.09%    failed      0.25%
+  60  POLPAL010177/3-701      42.14%    failed      2.00%
+  61  NUTLON004034/1-119      90.15%    passed     78.30%
+  62  NEODAM009786/6-686      43.63%    failed      0.01%
+  63  PERSWS008544/28-735     41.39%    passed     91.48%
+  64  NAEFOW001121/29-756     39.74%    failed      0.00%
+  65  JAKBAH010497/8-813      33.28%    failed      0.00%
+  66  SECSPE002809/2-599      50.50%    failed      4.65%
+  67  RHOMAR005293/24-441     65.40%    passed     74.91%
+  68  HYPCAT004189/4-695      42.72%    passed     89.55%
+  69  SAPDIC009791/4-687      43.38%    passed     93.07%
+  70  PHYINF013215/4-683      43.71%    passed     99.84%
+  71  CLAOKA011947/212-941    39.57%    passed     19.17%
+  72  CHASUB000348/1-488      59.60%    passed     59.69%
+  73  CHASUB015444/158-452    75.66%    failed      2.63%
+  74  PHATRI007954/3-741      38.82%    failed      0.25%
+  75  PLATAR008610/271-399    89.32%    failed      2.56%
+  76  AURLIM012058/4-739      39.07%    passed     87.52%
+  77  HONFER007105/4-742      38.82%    passed     30.42%
+  78  MADERY027340/1-308      74.50%    failed      0.00%
+  79  COLVIE021821/1-276      77.15%    passed     98.94%
+  80  BICSPE011658/108-811    41.72%    failed      1.81%
+  81  HALSPE000361/2-376      68.96%    failed      0.00%
+  82  NANOCE023330/1-300      75.17%    passed     42.96%
+  83  MATSPE000492/3-681      43.79%    passed      6.26%
+  84  MANPLA017653/1-219      81.87%    passed     87.98%
+  85  LAPGUS003812/1-502      58.44%    passed     62.28%
+  86  LAPGUS003809/1-130      89.24%    passed     26.91%
+  87  NUTLON009635/1-222      81.62%    passed     49.57%
+  88  BIGNAT009824/4-670      44.78%    passed     16.18%
+  89  PLABRA005021/13-706     42.55%    passed     14.69%
+  90  LEPVOR015983/22-487     61.42%    passed     91.27%
+  91  MASSPE014391/4-717      43.46%    passed     12.07%
+  92  HALSEO004483/1-585      51.57%    passed     17.47%
+  93  RUSMAR001668/1-379      68.71%    failed      3.44%
+  94  PAUCHR001374/7-462      62.25%    passed     10.29%
+  95  HALSEO004484/85-320     80.46%    passed     69.23%
+  96  HALSEO004482/132-308    85.35%    passed     68.53%
+  97  COLSPE009579/1-508      57.95%    passed     59.30%
+  98  PLAMIC006636/4-722      40.48%    failed      2.99%
+  99  RAPHET004774/31-721     42.80%    passed     70.27%
+ 100  ACASPE017228/25-711     43.13%    passed     27.68%
+ 101  CHOSPE007587/1-191      84.19%    passed     98.30%
+ 102  ACAPLA003455/4-690      43.13%    passed     45.66%
+ 103  CRAGIG030406/5-688      43.38%    passed     44.82%
+ 104  LEUCOM062131/1-122      89.90%    passed     63.16%
+ 105  SCHMAN006155/8-682      44.12%    passed     25.82%
+ 106  PRIPAC027676/23-701     43.79%    passed     65.06%
+ 107  STRRAT012100/4-681      43.87%    passed      6.46%
+ 108  CIOINT016564/4-190      84.52%    failed      2.31%
+ 109  IXOSCA008515/4-690      43.13%    passed     78.51%
+ 110  DAPMAG017754/8-692      43.29%    passed     36.54%
+ 111  BOMMOR004302/5-683      43.79%    passed     98.73%
+ 112  DROMEL019339/27-690     45.03%    passed     94.44%
+ 113  BRABEL020769/4-685      43.54%    passed     72.49%
+ 114  CIOINT016563/1-373      69.12%    passed     49.86%
+ 115  HOMSAP049619/4-675      44.37%    passed     31.64%
+ 116  DANRER006852/4-675      44.37%    passed     33.33%
+ 117  DANRER023398/17-692     44.04%    passed     26.15%
+ 118  HOMSAP059864/4-671      44.70%    passed      5.36%
+ 119  DANRER022539/4-672      44.62%    passed     79.77%
+ 120  LEUCOM001475/4-678      44.12%    passed     68.38%
+ 121  NEMVEC021137/4-668      44.95%    passed     67.72%
+ 122  TRIADH002992/4-219      82.12%    passed     67.31%
+ 123  MNELEI006636/174-643    61.09%    passed     46.61%
+ 124  RAMVAR004467/11-692     43.54%    passed     86.65%
+ 125  TRIADH001313/1-124      89.74%    passed     45.32%
+ 126  MNELEI006637/4-216      82.37%    passed     89.38%
+ 127  MORVER006433/4-733      39.57%    passed     53.84%
+ 128  RHIIRR022454/4-699      42.38%    passed     50.54%
+ 129  UMBRAM009095/4-687      43.38%    passed     24.30%
+ 130  PARTRI009152/7-683      43.96%    passed     82.51%
+ 131  PARTRI009153/10-686     43.96%    passed     87.81%
+ 132  PARTRI009151/1-160      86.75%    passed     29.22%
+ 133  PARTRI009147/10-384     68.96%    passed     63.90%
+ 134  PARTRI009150/7-232      81.29%    passed     79.87%
+ 135  ENCINT001515/3-624      48.51%    failed      0.14%
+ 136  NEUCRA007017/4-706      41.80%    passed     67.96%
+ 137  SACCER004216/4-675      44.37%    failed      0.00%
+ 138  SCHPOM003633/4-681      43.87%    passed     83.41%
+ 139  BASMER010349/1-653      45.94%    passed     73.79%
+ 140  USTMAY001032/3-689      43.13%    passed     48.74%
+ 141  CRYNEO001122/3-690      43.05%    passed     39.84%
+ 142  AGABIS003999/1-275      77.24%    passed      6.15%
+ 143  COEREV005070/4-691      43.05%    failed      0.00%
+ 144  GONPRO012560/3-695      42.63%    passed     99.57%
+ 145  SPIPUN007344/4-243      80.13%    passed     26.38%
+ 146  SYNPLU005779/1-273      77.40%    passed     31.09%
+ 147  NEOSPE019197/4-693      42.88%    failed      0.01%
+ 148  NEOSPE013126/4-235      80.79%    passed     23.38%
+ 149  SYNPLU005781/1-158      86.92%    failed      2.11%
+ 150  SPIPUN007542/118-416    75.25%    passed     83.88%
+ 151  ALLMAC015059/4-670      44.78%    passed     13.17%
+ 152  ALLMAC003355/4-670      44.78%    passed      9.46%
+ 153  ROZALL005537/4-660      45.61%    failed      0.03%
+ 154  PARATL016192/170-533    69.87%    passed     33.04%
+ 155  NUCSPE032039/170-534    69.87%    passed     33.04%
+ 156  NUCSPE032053/18-216     83.61%    passed     95.15%
+ 157  PARATL016196/18-215     83.61%    passed     95.15%
+ 158  DIAGRA035198/2-686      43.29%    passed     94.37%
+ 159  SALKVE018186/13-704     42.72%    passed     72.59%
+ 160  NUTLON002372/12-212     83.36%    passed     76.12%
+ 161  CAPOWC003402/1-555      54.06%    passed      7.49%
+ 162  CHRPER000901/4-688      43.29%    passed     21.96%
+ 163  CREFRA003876/2-681      43.71%    passed     87.60%
+ 164  PLATAR008607/1-333      72.43%    failed      0.02%
+ 165  MICMAR136216/26-699     44.21%    passed     82.30%
+ 166  DIPROT023069/4-672      44.62%    passed     99.68%
+ 167  DIPROT023071/4-399      67.22%    passed     51.63%
+ 168  DIPROT023068/4-358      70.61%    passed     75.19%
+ 169  RIGRAM016281/4-685      43.54%    passed     23.53%
+ 170  HALSPE009631/1-290      76.08%    failed      0.00%
+ 171  ANAIGN002346/9-677      44.62%    failed      0.00%
+ 172  SECSPE012422/4-218      82.20%    passed     11.73%
+ 173  MASBAL006668/6-666      45.28%    passed     20.25%
+ 174  PICSPE026145/1-307      74.59%    passed      6.37%
+ 175  THETRA000962/268-713    63.08%    failed      1.03%
+ 176  ACACAS005974/7-687      43.63%    passed     99.67%
+ 177  VERVER005939/4-678      44.12%    passed     40.64%
+ 178  ARCINT001873/4-661      45.53%    passed     12.64%
+ 179  ENTHIS002093/4-666      45.12%    failed      0.02%
+ 180  PLAFUN010394/21-699     43.79%    passed     19.70%
+ 181  PHAKIR014182/4-729      39.90%    failed      0.34%
+ 182  GLOWIT023884/5-675      44.45%    passed     92.94%
+ 183  CYAPAR001112/4-668      44.95%    passed     98.44%
+ 184  RHOMAR012775/1-262      78.31%    passed     86.11%
+ 185  CYAGLO001062/1-164      86.51%    passed     63.39%
+ 186  MALCAL006526/4-681      43.87%    passed     86.85%
+ 187  MALJAK004362/1-649      46.27%    passed     51.07%
+ 188  TELSUB034731/2-496      59.02%    passed     43.15%
+ 189  TELSPE003506/1-216      82.12%    passed     82.88%
+ 190  GEFOKE022100/4-674      44.45%    passed     97.34%
+ 191  GRACHO005435/4-690      43.13%    passed     11.94%
+ 192  RUSMAR000838/4-670      44.78%    passed     48.88%
+ 193  CYAMER000624/4-710      41.47%    failed      0.00%
+ 194  PORPUR009153/18-700     43.46%    failed      0.45%
+ 195  GALSUL002458/4-683      43.71%    passed     49.98%
+ 196  PALBIL008645/1-327      72.93%    passed     18.65%
+ 197  PRYPAR015288/1-720      40.48%    passed     95.63%
+ 198  GEPOCE032290/1-374      69.12%    passed     67.23%
+ 199  GEPOCE050224/1-275      77.24%    passed     22.97%
+ 200  GEPOCE027169/1-266      78.31%    passed     32.49%
+ 201  DIALUT000653/22-775     37.58%    failed      0.00%
+ 202  GUITHE008248/12-691     43.71%    passed     62.18%
+ 203  BAFFRI057181/75-758     43.38%    passed     72.75%
+ 204  GEMCRY016094/12-714     41.80%    passed      8.68%
+ 205  GONPAC030627/22-448     64.65%    passed     84.91%
+ 206  MONEXI013555/21-915     25.91%    failed      0.02%
+ 207  PARPYR004010/1-300      75.17%    failed      0.29%
+ 208  NEPPYR025014/141-800    45.45%    passed     99.86%
+ 209  COCSUB002858/13-662     46.19%    passed     11.54%
+ 210  CHLVAR007778/9-710      41.89%    passed      9.61%
+ 211  CAULEN005542/9-631      48.43%    passed     18.06%
+ 212  CHLREI016405/14-698     43.29%    failed      0.00%
+ 213  MONNEG001482/15-247     80.71%    failed      0.52%
+ 214  MICSPE000543/29-740     41.06%    passed      8.00%
+ 215  OSTTAU000916/17-684     44.70%    passed     99.80%
+ 216  PARPYR003357/1-220      81.79%    passed     44.39%
+ 217  KLENIT012966/12-687     44.04%    passed     95.68%
+ 218  PRACOL000453/12-688     43.96%    passed      6.47%
+ 219  CHLATM006531/15-665     46.11%    passed     91.34%
+ 220  CHABRA000922/11-382     69.21%    passed     76.87%
+ 221  MARPOL003724/10-674     44.95%    passed     97.73%
+ 222  CHABRA000864/1-324      73.18%    failed      0.11%
+ 223  SORBIC042655/22-686     44.95%    passed     98.29%
+ 224  ARATHA007906/11-673     45.12%    passed     96.00%
+ 225  CYCPAN027555/10-685     44.04%    passed     99.20%
+ 226  LEPVOR043648/1-229      81.04%    passed     18.73%
+WARNING: 88 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                   54.87%  67 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: STEHIS000387/40-693 is identical to OXYTRI001584/40-693 but kept for subsequent analysis
+NOTE: NUCSPE032039/170-534 is identical to PARATL016192/170-533 but kept for subsequent analysis
+NOTE: PARATL016196/18-215 is identical to NUCSPE032053/18-216 but kept for subsequent analysis
+Creating fast initial parsimony tree by random order stepwise addition...
+16.282 seconds, parsimony score: 43328 (based on 1197 sites)
+Generating 1000 samples for ultrafast bootstrap (seed: 134023)...
+
+NOTE: 176 MB RAM (0 GB) is required!
+Measuring multi-threading efficiency up to 8 CPU cores
+Increase to 10 rounds for branch lengths
+2 trees examined
+Threads: 1 / Time: 9.728 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -215519
+Threads: 2 / Time: 6.409 sec / Speedup: 1.518 / Efficiency: 76% / LogL: -215519
+Threads: 3 / Time: 4.668 sec / Speedup: 2.084 / Efficiency: 69% / LogL: -215519
+Threads: 4 / Time: 3.935 sec / Speedup: 2.472 / Efficiency: 62% / LogL: -215519
+Threads: 5 / Time: 4.138 sec / Speedup: 2.351 / Efficiency: 47% / LogL: -215519
+BEST NUMBER OF THREADS: 4
+
+Estimate model parameters (epsilon = 0.100)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.380
+Init pinv, alpha: 0.001, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.377
+Init pinv, alpha: 0.002, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.377
+Init pinv, alpha: 0.003, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.377
+Init pinv, alpha: 0.004, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.377
+Init pinv, alpha: 0.005, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.377
+Init pinv, alpha: 0.006, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.377
+Init pinv, alpha: 0.007, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.377
+Init pinv, alpha: 0.008, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.377
+Init pinv, alpha: 0.009, 1.000 / Estimate: 0.001, 1.070 / LogL: -185645.377
+Optimal pinv,alpha: 0.001, 1.070 / LogL: -185645.377
+
+Parameters optimization took 54.123 sec
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 5.77481 secs using 396% CPU
+Computing ML distances took 5.775422 sec (of wall-clock time) 22.867388 sec (of CPU time)
+WARNING: Some pairwise ML distances are too long (saturated)
+Setting up auxiliary I and S matrices: done in 0.000423908 secs using 341.3% CPU
+Computing RapidNJ tree took 0.022436 sec (of wall-clock time) 0.024966 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -187882.439
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 2.074 second
+Computing log-likelihood of 98 initial trees ... 25.043 seconds
+Current best score: -185645.377
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -184747.950
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -184409.467
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 7: -184345.630
+Iteration 10 / LogL: -184586.804 / Time: 0h:4m:29s

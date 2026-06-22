@@ -1,0 +1,58 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║  AlphaFold 3 Server 批量提交操作指南                           ║
+╚══════════════════════════════════════════════════════════════╝
+
+  AF3 Server 地址: https://alphafold.com/
+
+  ┌────────────────────────────────────────────────────┐
+  │  提交步骤 (每个物种重复一次)                        │
+  └────────────────────────────────────────────────────┘
+
+  1. 打开 https://alphafold.com/
+  2. 点击 'Try AlphaFold 3'
+  3. 选择 'Custom Mode'
+  4. 上传对应的 FASTA 文件 (或粘贴序列)
+  5. 在序列输入框中填入两条序列:
+     Sequence 1: NSE5 (第一条)
+     Sequence 2: NSE6 (第二条)
+  6. 确认 Job Type 为 'Protein-Protein Complex'
+  7. 提交并记录 Job ID
+  8. 等待结果 (通常 10-30 分钟, 排队可能更久)
+  9. 下载预测结果 (.pdb 或 .cif 格式)
+
+  ┌────────────────────────────────────────────────────┐
+  │  提交清单 (按顺序)                                   │
+  └────────────────────────────────────────────────────┘
+
+  1. Candida albicans               NSE5:A0A1D8PKK5     NSE6:A0A1D8PNX6      
+  2. Candida glabrata               NSE5:Q6FSX3         NSE6:Q6FWW8          
+  3. Candidozyma auris              NSE5:A0A2H1A6T8     NSE6:A0AAW0V9V3      
+  4. Aspergillus fumigatus          NSE5:Q4WQL7         NSE6:UPI003CD0FAFC   
+  5. Cryptococcus neoformans        NSE5:Q5KC21         NSE6:Q5KNF5          
+  ★. Saccharomyces cerevisiae       NSE5:Q03718         NSE6:P40026           [SANITY CHECK]
+
+  ┌────────────────────────────────────────────────────┐
+  │  结果文件命名规范                                    │
+  └────────────────────────────────────────────────────┘
+
+  下载后将结果文件重命名为:
+
+    AF3_C_albicans_predicted.pdb  (或 .cif)
+    AF3_C_gabrata_predicted.pdb  (或 .cif)
+    AF3_C_auris_predicted.pdb  (或 .cif)
+    AF3_A_fumigatus_predicted.pdb  (或 .cif)
+    AF3_C_neoformans_predicted.pdb  (或 .cif)
+    AF3_S_cerevisiae_predicted.pdb  (或 .cif)
+
+  将所有结果文件放入:
+    /Users/mingsmacbook/Desktop/20260604Test/output_fig4/af3_results/
+
+  ┌────────────────────────────────────────────────────┐
+  │  注意事项                                            │
+  └────────────────────────────────────────────────────┘
+
+  • AF3 单次限制: 最多 3 条序列/任务, 我们每次只提交 2 条 (异源二聚体)
+  • AF3 限制: 每天每用户 ~10 次提交, 6 个任务可一天内完成
+  • 如果排队时间长, 可利用等待时间准备 PyMOL session
+  • S. cerevisiae 结果必须先验证通过后才分析其余 5 种病原真菌

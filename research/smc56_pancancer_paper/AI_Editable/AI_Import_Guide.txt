@@ -1,0 +1,103 @@
+Adobe Illustrator Import Guide — SMC5/6 Pan-Cancer Figures
+Generated: 2026-06-18
+================================================================
+
+OUTPUT FILES
+─────────────────────────────────────────────────────────────────
+Individual SVG (fully editable — recommended for AI):
+  Fig1_9Subunits_PanCancer_Heatmap.svg   Pan-cancer 9-subunit heatmap
+  Fig2_SubComplex_Heatmaps.svg            Sub-complex heatmaps
+  Fig3_CBS_Indices_Heatmap.svg            CBS stoichiometric indices
+  Fig4_Zscore_WithinCancer_Heatmap.svg   Within-cancer z-score heatmap
+  Fig5_SubComplex_vs_HRD_ScatterMatrix.svg  Sub-complex vs HRD
+  Fig6_panelA.svg  /  panelB.svg  /  panelC.svg  /  panelD.svg
+  FigA_Subunit_Expression_Heatmap.svg
+  FigB_Subunit_Violin_byCancer.svg
+  FigC_Subunit_Boxplot_PanCancer.svg
+  FigD_SI_Distribution_Top10.svg
+  FigE_SHAP_SI_Drivers.svg
+
+Composite/Combined (integrated layouts):
+  Fig6_HRD_vs_SI_COMBINED.svg   ← All 4 Fig6 panels in 2×2 grid (SVG)
+  Fig6_HRD_vs_SI_COMBINED.pdf   ← Same, as vector PDF
+  FigAE_Legacy_Overview.svg     ← FigA/C/D/E grid overview
+
+Master PDF (all figures, vector, AI-openable):
+  SMC56_AllFigures_MASTER.pdf   ← 14-page, all figures with title labels
+
+─────────────────────────────────────────────────────────────────
+HOW TO OPEN IN ADOBE ILLUSTRATOR
+─────────────────────────────────────────────────────────────────
+SVG files (best editability):
+  File → Open → select .svg
+  All paths, text, and groups are independently selectable.
+  Fonts: Helvetica/Arial used throughout; embed if needed
+    (Type → Find Font → substitute if Helvetica unavailable).
+
+PDF files (good editability):
+  File → Open → select .pdf → "Import PDF" dialog
+    • Page Range: choose specific page or All
+    • Leave "Convert gradients to mesh" UNCHECKED
+    • Leave "Preserve Overprints" as default
+  All vector elements from R/ggplot2 are preserved as paths.
+
+─────────────────────────────────────────────────────────────────
+EDITING TIPS IN ILLUSTRATOR
+─────────────────────────────────────────────────────────────────
+Ungrouping:
+  Select All (Cmd+A) → Object → Ungroup (repeat 2-3×)
+  This separates ggplot2 grouped elements (axes, legend, geoms).
+
+Editing text (axis labels, titles):
+  Double-click text element → edit in-place
+  Use the Character panel to change font/size
+
+Changing colours:
+  Select a bar/point → Edit → Edit Colors → Recolor Artwork
+  Or use the Eyedropper for precise colour matching
+
+Aligning panels (for Fig6_COMBINED):
+  Window → Align → select panels → Distribute Horizontally/Vertically
+
+Exporting for print (≥300 DPI):
+  File → Export → Export As → TIFF (300 DPI, CMYK for print)
+  or  File → Save As → PDF/X-1a (press-ready PDF)
+
+─────────────────────────────────────────────────────────────────
+FIGURE DESCRIPTIONS
+─────────────────────────────────────────────────────────────────
+Fig 1  Pan-cancer heatmap of 9 SMC5/6 subunit log2(TPM+0.001) expression
+       across 30 TCGA cancer types; rows=subunits, cols=cancer types,
+       clustered by hierarchical clustering.
+
+Fig 2  Sub-complex expression heatmaps (Head/Kleisin/HAWK arms separately).
+
+Fig 3  CBS (Complex Balance Score) indices heatmap across cancer types.
+
+Fig 4  Within-cancer z-score heatmap; values centred per cancer type.
+
+Fig 5  Scatter matrix: each sub-complex score vs HRD scarring metrics.
+
+Fig 6  HRD Scarring vs Stoichiometric Index (SI) — NEGATIVE RESULT:
+       at cancer-type level, SI is orthogonal to HRD/aneuploidy/WGD.
+       This strengthens the manuscript — SI captures within-sample
+       stoichiometric variation not collinear with genomic scarring.
+       Panel A: SI vs HRD Score (Spearman ρ=−0.107, p=0.573)
+       Panel B: Correlation tile (SI × HRD × Aneuploidy × WGD)
+       Panel C: HRD per cancer sorted by SI
+       Panel D: SI vs Aneuploidy Score (ρ=0.005, p=0.978)
+
+Supp A-E  Legacy figures (earlier analysis version):
+       A: Subunit expression heatmap
+       B: Violin plots by cancer type
+       C: Pan-cancer boxplot
+       D: SI distribution (top-10 cancer types)
+       E: SHAP values for SI drivers (subunit importance)
+─────────────────────────────────────────────────────────────────
+DATA SOURCES
+─────────────────────────────────────────────────────────────────
+Expression: UCSC Xena Toil Hub (STAR-RSEM, hg38, GENCODEv23)
+  N = 492 samples, 30 cancer types
+HRD scores: Knijnenburg et al. 2018 Cell Reports (GDC PanCan-DDR-2018)
+SI definition: SI_j = Var(z_i) for i in 8 SMC5/6 subunits (cancer-type z-score)
+Subunits: SMC5, SMC6, NSMCE1, NSMCE2, NSMCE3, SLF1, SLF2, SIMC1
