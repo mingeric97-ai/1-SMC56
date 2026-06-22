@@ -1,0 +1,62 @@
+# ============================================================
+# 1-SMC56 Project .gitignore
+# Created: 2026-06-22
+# Purpose: Exclude large raw data files & garbage from git tracking
+# ============================================================
+
+# --- 原始大数据文件（可从公开数据库重新下载） ---
+# TCGA/GDC 原始下载数据（gene_counts.tsv 等，共 ~14GB）
+research/raw_data/
+
+# 进化分析大文件
+research/evolution/smc_evolution/data/proteomes/*.faa
+research/evolution/SMCevolution/protein_families/Hawk/*.pse
+
+# --- 嵌套 git 仓库 ---
+research/evolution/SMCevolution/
+
+# --- 系统垃圾文件 ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# --- R 相关垃圾 ---
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+*.Rhistory
+
+# --- Python 垃圾 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+**/site-packages/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- 日志与临时文件 ---
+*.log
+*.tmp
+*.temp
+*~
+
+# --- 压缩包（内容已在仓库中展开保留）---
+archive/251026smc/SMC56_results_bundle.zip
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
