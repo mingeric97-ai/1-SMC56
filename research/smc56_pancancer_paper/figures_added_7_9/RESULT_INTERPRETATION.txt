@@ -1,4 +1,0 @@
-Mixed-effect model skipped: only 0 patient-level SI-DDR matches.
-Survival skipped: insufficient matched real clinical data (n=0, events=0).
-Figure 9 CPTAC result: 9/9 available SMC5/6 subunit correlations were positive; median rho=0.66, supporting partial protein-level consistency but not proving protein-level SI.
-DepMap note: only a gene-level essentiality summary was found locally, not CRISPRGeneEffect.csv plus cell-line SI tertiles; the requested Mann-Whitney SI group test was therefore skipped rather than fabricated.

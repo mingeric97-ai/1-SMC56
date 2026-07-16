@@ -1,5 +1,0 @@
-id	filename	md5	size	state
-1c6ab128-b7bd-4a6c-8e5d-8cd3d154f802	1c6ab128-b7bd-4a6c-8e5d-8cd3d154f802/5957c3ef-b6e7-4b4d-b8cf-d04f85b4160b.rna_seq.augmented_star_gene_counts.tsv	9d24a2be388cee6e2db71d77b1e1dccc	4220068	validated
-78a0f8f9-e010-4a10-978c-94c8bb9157cd	78a0f8f9-e010-4a10-978c-94c8bb9157cd/7e02abeb-88a6-4d15-8d27-7f7d05d22fee.rna_seq.augmented_star_gene_counts.tsv	9babe95a8d23764820be15be589b8240	4222477	validated
-7b90b9fd-0015-47b9-9148-f040c1cfcb5a	7b90b9fd-0015-47b9-9148-f040c1cfcb5a/4a4dd56e-7eeb-48ec-88e6-e75a5ea633fa.rna_seq.augmented_star_gene_counts.tsv	2f955ad255f6e957e0314d18ea7029ca	4213051	validated
-9f3e5801-6094-4439-b993-10bba8921da8	9f3e5801-6094-4439-b993-10bba8921da8/1aebba5f-9fb7-4c40-ade6-7dc6c2960d63.rna_seq.augmented_star_gene_counts.tsv	649fccc6eb9800f05d2b4b5b77d73552	4222440	validated
